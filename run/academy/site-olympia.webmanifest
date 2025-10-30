@@ -1,0 +1,20 @@
+{
+  "name": "Olympia: Geometry Contests",
+  "short_name": "ιOlympia",
+  "start_url": "../olympia/",
+  "display": "standalone",
+  "background_color": "#075985",
+  "theme_color": "#075985",
+  "icons": [
+    {
+      "src": "images/olympia/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/olympia/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

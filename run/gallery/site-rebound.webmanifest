@@ -1,0 +1,20 @@
+{
+  "name": "Billiards with Any Shape",
+  "short_name": "ιRebound",
+  "start_url": "../rebound/",
+  "display": "standalone",
+  "background_color": "#86198f",
+  "theme_color": "#86198f",
+  "icons": [
+    {
+      "src": "images/rebound/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/rebound/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

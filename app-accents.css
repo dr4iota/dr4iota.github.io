@@ -1,0 +1,88 @@
+/* Generated from per-app app-meta.yaml accent fields. */
+
+body.app-example,
+.suite-head.app-example,
+.app-card.app-example { --accent: #475569; --accent-strong: #475569; }
+
+body.app-fractal,
+.suite-head.app-fractal,
+.app-card.app-fractal { --accent: #4f46e5; --accent-strong: #4f46e5; }
+
+body.app-kaleido,
+.suite-head.app-kaleido,
+.app-card.app-kaleido { --accent: #be185d; --accent-strong: #be185d; }
+
+body.app-rebound,
+.suite-head.app-rebound,
+.app-card.app-rebound { --accent: #a21caf; --accent-strong: #a21caf; }
+
+body.app-gallery,
+.suite-head.app-gallery,
+.app-card.app-gallery { --accent: #7c3aed; --accent-strong: #7c3aed; }
+
+body.app-trikona,
+.suite-head.app-trikona,
+.app-card.app-trikona { --accent: #047857; --accent-strong: #047857; }
+
+body.app-olympia,
+.suite-head.app-olympia,
+.app-card.app-olympia { --accent: #0369a1; --accent-strong: #0369a1; }
+
+body.app-academy,
+.suite-head.app-academy,
+.app-card.app-academy { --accent: #0f766e; --accent-strong: #0f766e; }
+
+body.app-packing,
+.suite-head.app-packing,
+.app-card.app-packing { --accent: #b45309; --accent-strong: #b45309; }
+
+body.app-nesting,
+.suite-head.app-nesting,
+.app-card.app-nesting { --accent: #c2410c; --accent-strong: #c2410c; }
+
+body.app-tessera,
+.suite-head.app-tessera,
+.app-card.app-tessera { --accent: #4d7c0f; --accent-strong: #4d7c0f; }
+
+body.app-parquet,
+.suite-head.app-parquet,
+.app-card.app-parquet { --accent: #4d7c0f; --accent-strong: #4d7c0f; }
+
+@media (prefers-color-scheme: dark) {
+  body.app-example,
+  .suite-head.app-example,
+  .app-card.app-example { --accent: #94a3b8; --accent-strong: #475569; }
+  body.app-fractal,
+  .suite-head.app-fractal,
+  .app-card.app-fractal { --accent: #818cf8; --accent-strong: #4f46e5; }
+  body.app-kaleido,
+  .suite-head.app-kaleido,
+  .app-card.app-kaleido { --accent: #f472b6; --accent-strong: #be185d; }
+  body.app-rebound,
+  .suite-head.app-rebound,
+  .app-card.app-rebound { --accent: #e879f9; --accent-strong: #a21caf; }
+  body.app-gallery,
+  .suite-head.app-gallery,
+  .app-card.app-gallery { --accent: #a78bfa; --accent-strong: #7c3aed; }
+  body.app-trikona,
+  .suite-head.app-trikona,
+  .app-card.app-trikona { --accent: #34d399; --accent-strong: #047857; }
+  body.app-olympia,
+  .suite-head.app-olympia,
+  .app-card.app-olympia { --accent: #38bdf8; --accent-strong: #0369a1; }
+  body.app-academy,
+  .suite-head.app-academy,
+  .app-card.app-academy { --accent: #2dd4bf; --accent-strong: #0f766e; }
+  body.app-packing,
+  .suite-head.app-packing,
+  .app-card.app-packing { --accent: #fbbf24; --accent-strong: #b45309; }
+  body.app-nesting,
+  .suite-head.app-nesting,
+  .app-card.app-nesting { --accent: #fb923c; --accent-strong: #c2410c; }
+  body.app-tessera,
+  .suite-head.app-tessera,
+  .app-card.app-tessera { --accent: #a3e635; --accent-strong: #4d7c0f; }
+  body.app-parquet,
+  .suite-head.app-parquet,
+  .app-card.app-parquet { --accent: #a3e635; --accent-strong: #4d7c0f; }
+}

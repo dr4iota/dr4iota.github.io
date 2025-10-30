@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" type="image/webp" href="/run/packing/images/nesting/app-icon-96.webp">
+  <title>Rectangles — Tangram &amp; Nesting Puzzles</title>
+  <meta name="description" content="Tangrams and other puzzles of fitting and turning wooden pieces by hand.">
+  <link rel="canonical" href="https://driota.xyz/nesting/rectangles.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rectangles — Tangram &amp; Nesting Puzzles">
+  <meta property="og:description" content="Tangrams and other puzzles of fitting and turning wooden pieces by hand.">
+  <meta property="og:url" content="https://driota.xyz/nesting/rectangles.html">
+  <meta property="og:image" content="https://driota.xyz/run/packing/images/nesting/app-icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rectangles — Tangram &amp; Nesting Puzzles">
+  <meta name="twitter:description" content="Tangrams and other puzzles of fitting and turning wooden pieces by hand.">
+  <meta name="twitter:image" content="https://driota.xyz/run/packing/images/nesting/app-icon-512.png">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../katex/katex.min.css">
+  <link rel="stylesheet" href="../app-accents.css">
+  <!-- AdSense disabled — uncomment to re-enable
+  <meta name="google-adsense-account" content="ca-pub-5400548434612970">
+  <script
+     async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5400548434612970"
+     crossorigin="anonymous"></script>
+  -->
+  <!-- Cloudflare Web Analytics — cookieless, no PII (see misc/website/privacy.md
+       → "Analytics and ads"). Injected into <head> of every rendered site page
+       (shell + homepage) via the ANALYTICS_HEAD placeholder. The token is public (it ships in
+       page HTML) — config, not a secret. To disable, wrap the <script> in an HTML
+       comment. -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": "0117ae5b1fac4c61a5d166f39cb61fee"}'></script>
+</head>
+<body class="app-nesting">
+  <div class="container">
+    <nav class="topnav">
+      <a href="../">← Doctor Iota</a>
+      <span class="spacer"></span>
+      <a href="https://www.youtube.com/@driota">YouTube</a>
+      <a href="https://www.instagram.com/driota.xyz/">Instagram</a>
+      <a href="https://www.tiktok.com/@driota.xyz">TikTok</a>
+      <a href="https://groups.google.com/g/driota">Google Group</a>
+      <a href="https://driota.xyz/feedback.html">Drop a Note</a>
+      <a href="https://github.com/dr4iota/dr4iota.github.io/releases">Releases</a>
+    </nav>
+    <article class="prose">
+    <div class="open-in-app"><a class="btn btn-sm primary" href="/run/nesting/?group=rectangles">Open in Tangram &amp; Nesting Puzzles →</a></div>
+    <h1>Rectangles — Tangram &amp; Nesting Puzzles</h1>
+    <p><strong>Rectangles</strong> asks you to fill a box with rectangles, so that no gap is left and
+    nothing overlaps. Every piece is used, and the 14 levels have from 5 to 19 pieces.</p>
+    <h2>Where it comes from</h2>
+    <p>A computer program built 13 of the levels from their fills, so every box can be filled.</p>
+    <p>The last level, Ten squares, is of an older kind: a rectangle made of squares that are all
+    different. Its box is 105 by 104. Zbigniew Moroń published the first two of the kind in 1925:
+    one of nine squares, 33 by 32, and one of ten, 65 by 47.</p>
+    <h2>How to play</h2>
+    <p>A piece may turn a quarter turn to fit. Turned that way, its width and height swap. No two
+    pieces may overlap, and none may stick out past the edge of the box. Every piece goes in:
+    the solution uses them all.</p>
+    <h2>The math</h2>
+    <p>A tiling covers a region with no gap and no overlap. The first check is area. The
+    pieces&#39; areas must add up to the box&#39;s area exactly, or a gap or an overlap is left. The
+    levels are built so that they do.</p>
+    <p>A second rule shapes every box. No horizontal or vertical line runs across the box
+    without cutting a piece. Such a line would split the box into two smaller boxes, and the
+    puzzle would become two easier ones.</p>
+    <p>Each level that the program built has a set number of pieces, from a series of 5 to 19. Among
+    the fills that a randomized search found with that number, the level takes the one with the
+    fewest stacked pairs, two pieces touching along a whole common side. No fill is proved best, and
+    other fills may exist.</p>
+    </article>
+    <hr>
+    <footer>
+      <p>© Doctor Iota.
+        <small>
+          <a href="../privacy.html">Privacy policy</a> ·
+          <a href="https://github.com/dr4iota/dr4iota.github.io/releases">Releases</a>
+        </small>
+      </p>
+      <small class="build-info">Built 2026-12-31 21:44 UTC · v0.6.1.5 · d9d29766</small>
+    </footer>
+    <!-- AdSense disabled — uncomment to re-enable
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-5400548434612970"
+         data-ad-slot="5745481735"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+  </div>
+</body>
+</html>

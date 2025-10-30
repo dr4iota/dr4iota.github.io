@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" type="image/webp" href="/run/packing/images/nesting/app-icon-96.webp">
+  <title>Circles in a Square — Tangram &amp; Nesting Puzzles</title>
+  <meta name="description" content="Tangrams and other puzzles of fitting and turning wooden pieces by hand.">
+  <link rel="canonical" href="https://driota.xyz/nesting/disks-in-square.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Circles in a Square — Tangram &amp; Nesting Puzzles">
+  <meta property="og:description" content="Tangrams and other puzzles of fitting and turning wooden pieces by hand.">
+  <meta property="og:url" content="https://driota.xyz/nesting/disks-in-square.html">
+  <meta property="og:image" content="https://driota.xyz/run/packing/images/nesting/app-icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Circles in a Square — Tangram &amp; Nesting Puzzles">
+  <meta name="twitter:description" content="Tangrams and other puzzles of fitting and turning wooden pieces by hand.">
+  <meta name="twitter:image" content="https://driota.xyz/run/packing/images/nesting/app-icon-512.png">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../katex/katex.min.css">
+  <link rel="stylesheet" href="../app-accents.css">
+  <!-- AdSense disabled — uncomment to re-enable
+  <meta name="google-adsense-account" content="ca-pub-5400548434612970">
+  <script
+     async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5400548434612970"
+     crossorigin="anonymous"></script>
+  -->
+  <!-- Cloudflare Web Analytics — cookieless, no PII (see misc/website/privacy.md
+       → "Analytics and ads"). Injected into <head> of every rendered site page
+       (shell + homepage) via the ANALYTICS_HEAD placeholder. The token is public (it ships in
+       page HTML) — config, not a secret. To disable, wrap the <script> in an HTML
+       comment. -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": "0117ae5b1fac4c61a5d166f39cb61fee"}'></script>
+</head>
+<body class="app-nesting">
+  <div class="container">
+    <nav class="topnav">
+      <a href="../">← Doctor Iota</a>
+      <span class="spacer"></span>
+      <a href="https://www.youtube.com/@driota">YouTube</a>
+      <a href="https://www.instagram.com/driota.xyz/">Instagram</a>
+      <a href="https://www.tiktok.com/@driota.xyz">TikTok</a>
+      <a href="https://groups.google.com/g/driota">Google Group</a>
+      <a href="https://driota.xyz/feedback.html">Drop a Note</a>
+      <a href="https://github.com/dr4iota/dr4iota.github.io/releases">Releases</a>
+    </nav>
+    <article class="prose">
+    <div class="open-in-app"><a class="btn btn-sm primary" href="/run/nesting/?group=disks-in-square">Open in Tangram &amp; Nesting Puzzles →</a></div>
+    <h1>Circles in a Square — Tangram &amp; Nesting Puzzles</h1>
+    <p><strong>Circles in a Square</strong> asks you to fit equal circles into the smallest square that holds them.
+    Its ten levels have 7 to 22 circles.</p>
+    <h2>Where it comes from</h2>
+    <p>All ten packings are proved to be the best possible. J. Schaer proved the one for 7 circles in
+    1964, and with A. Meir the one for 8, in a paper of 1965. G. Wengerodt proved the one for 14 in
+    1987. C. de Groot, R. Peikert and D. Würtz proved the one for 10 in 1990 with the help of a
+    computer, and Peikert and others those for 11, 13, 15, 17 and 19 in 1991. K. J. Nurmela and P.
+    R. J. Östergård proved the one for 22 in 1999.</p>
+    <p>The places of the pieces for 7, 10 and 13 circles are from Packomania, a web site of circle
+    packings by Eckard Specht. For the others, the places of the pieces are from the data of
+    <a href="https://github.com/Darkstorme697/PackingArena-Verify">Packing Arena</a>, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY
+    4.0</a>.</p>
+    <h2>How to play</h2>
+    <p>A circle looks the same however it is turned, so only its place matters. Some of these packings
+    are nearly rows, with one or two circles pushed out of line. Others follow no pattern at all,
+    and in some a circle is left loose.</p>
+    <h2>The math</h2>
+    <p>Four circles fit in a square as two rows of two, and nine as three rows of three. In a grid of
+    <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> by <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span>, circles of radius <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span></span></span></span> need a square of side <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span></span></span></span>. The grid is the best for 4, 9,
+    16, 25 and 36 circles. For 49 it is not: in 1996 Ronald L. Graham and Boris D. Lubachevsky found
+    a packing in a square of side about <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">13.948</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span></span></span></span>, a little under <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">14</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span></span></span></span>.</p>
+    <p>The reason is that a grid wastes space. It covers only <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0404em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6954em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0359em;">π</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.785</span></span></span></span> of the
+    square, and the hexagonal pattern, in which each circle touches six others, covers about 0.907
+    of the plane. The more circles there are, the more that difference counts.</p>
+    <h2>References</h2>
+    <ul>
+    <li>R. L. Graham and B. D. Lubachevsky, <a href="https://doi.org/10.37236/1240">Repeated Patterns of Dense Packings of Equal Disks in a
+    Square</a>, <em>Electronic Journal of Combinatorics</em> 3 (1996).</li>
+    <li>C. de Groot, R. Peikert and D. Würtz, &quot;The Optimal Packing of Ten Equal Circles in a Square&quot;,
+    IPS Research Report 90-12, ETH Zurich (1990).</li>
+    <li>K. J. Nurmela and P. R. J. Östergård, <a href="https://doi.org/10.1007/PL00009472">More Optimal Packings of Equal Circles in a
+    Square</a>, <em>Discrete &amp; Computational Geometry</em> 22 (1999),
+    439–457.</li>
+    <li>R. Peikert, D. Würtz, M. Monagan and C. de Groot, <a href="https://doi.org/10.1007/BFb0113271">Packing Circles in a Square: A Review and
+    New Results</a>, in <em>System Modelling and Optimization</em>, a
+    conference of 1991, Springer (1992), 45–54.</li>
+    <li>J. Schaer, <a href="https://doi.org/10.4153/CMB-1965-018-9">The Densest Packing of 9 Circles in a
+    Square</a>, <em>Canadian Mathematical Bulletin</em> 8 (1965),
+    273–277: its table has the best packings of two to nine.</li>
+    <li>J. Schaer and A. Meir, <a href="https://doi.org/10.4153/CMB-1965-004-x">On a Geometric Extremum
+    Problem</a>, <em>Canadian Mathematical Bulletin</em> 8 (1965),
+    21–27.</li>
+    <li>G. Wengerodt, <a href="https://eudml.org/doc/138375">Die dichteste Packung von 14 Kreisen in einem
+    Quadrat</a>, <em>Beiträge zur Algebra und Geometrie</em> 25 (1987), 25–46.</li>
+    <li>Eckard Specht, <em>Packomania</em>: <a href="https://www.packomania.com/csq/csq.html">Circles in a square</a>.</li>
+    <li>Packing Arena, its records of <a href="https://github.com/Darkstorme697/PackingArena-Verify/tree/main/data/records/cirinsqu">circles in a
+    square</a>.</li>
+    </ul>
+    </article>
+    <hr>
+    <footer>
+      <p>© Doctor Iota.
+        <small>
+          <a href="../privacy.html">Privacy policy</a> ·
+          <a href="https://github.com/dr4iota/dr4iota.github.io/releases">Releases</a>
+        </small>
+      </p>
+      <small class="build-info">Built 2026-12-31 21:44 UTC · v0.6.1.5 · d9d29766</small>
+    </footer>
+    <!-- AdSense disabled — uncomment to re-enable
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-5400548434612970"
+         data-ad-slot="5745481735"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+  </div>
+</body>
+</html>

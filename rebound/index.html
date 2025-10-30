@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" type="image/webp" href="/run/gallery/images/rebound/app-icon-96.webp">
+  <title>Billiards with Any Shape</title>
+  <meta name="description" content="Pool and billiards with any shape: shoot, collide and watch patterns appear.">
+  <link rel="canonical" href="https://driota.xyz/rebound/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Billiards with Any Shape">
+  <meta property="og:description" content="Pool and billiards with any shape: shoot, collide and watch patterns appear.">
+  <meta property="og:url" content="https://driota.xyz/rebound/">
+  <meta property="og:image" content="https://driota.xyz/run/gallery/images/rebound/app-icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Billiards with Any Shape">
+  <meta name="twitter:description" content="Pool and billiards with any shape: shoot, collide and watch patterns appear.">
+  <meta name="twitter:image" content="https://driota.xyz/run/gallery/images/rebound/app-icon-512.png">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../katex/katex.min.css">
+  <link rel="stylesheet" href="../app-accents.css">
+  <!-- AdSense disabled — uncomment to re-enable
+  <meta name="google-adsense-account" content="ca-pub-5400548434612970">
+  <script
+     async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5400548434612970"
+     crossorigin="anonymous"></script>
+  -->
+  <!-- Cloudflare Web Analytics — cookieless, no PII (see misc/website/privacy.md
+       → "Analytics and ads"). Injected into <head> of every rendered site page
+       (shell + homepage) via the ANALYTICS_HEAD placeholder. The token is public (it ships in
+       page HTML) — config, not a secret. To disable, wrap the <script> in an HTML
+       comment. -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": "0117ae5b1fac4c61a5d166f39cb61fee"}'></script>
+</head>
+<body class="app-rebound">
+  <div class="container">
+    <nav class="topnav">
+      <a href="../">← Doctor Iota</a>
+      <span class="spacer"></span>
+      <a href="https://www.youtube.com/@driota">YouTube</a>
+      <a href="https://www.instagram.com/driota.xyz/">Instagram</a>
+      <a href="https://www.tiktok.com/@driota.xyz">TikTok</a>
+      <a href="https://groups.google.com/g/driota">Google Group</a>
+      <a href="https://driota.xyz/feedback.html">Drop a Note</a>
+      <a href="https://github.com/dr4iota/dr4iota.github.io/releases">Releases</a>
+    </nav>
+    <header class="hero hero-split">
+      <div>
+        <h1>Billiards with Any Shape</h1>
+        <p class="lede">Pool and billiards with any shape: shoot, collide and watch patterns appear.</p>
+        <ul class="chips">
+          <li>Browser</li>
+          <li>Desktop</li>
+          <li>Mobile</li>
+          <li>Free</li>
+        </ul>
+      </div>
+      <img class="hero-art" src="/run/gallery/images/rebound/app-icon-192.webp" alt="Billiards with Any Shape icon" width="96" height="96">
+    </header>
+    <div class="cta-row">
+      <a class="btn primary" href="/run/rebound/">Open Billiards with Any Shape →</a>
+      <a class="btn secondary" href="./app-usage.html">Usage</a>
+      <a class="btn secondary" href="./app-about.html">About</a>
+      <a class="btn secondary" href="./feedback.html">Feedback</a>
+    </div>
+    
+    
+    <div class="strip-frame">
+      <button type="button" class="strip-nav strip-nav--prev" aria-label="Scroll back"></button>
+      <section class="sample-strip" aria-label="Sample pages">
+        <a class="sample-card" href="/run/rebound/?item=circle">
+          <img src="/images/preview/rebound/circle.webp" alt="The paths of forty balls in a round table" title="The paths of forty balls in a round table" loading="lazy" decoding="async">
+        </a>
+        <a class="sample-card" href="/run/rebound/?item=six-pocket">
+          <img src="/images/preview/rebound/six-pocket.webp" alt="Six-pocket pool, ready to shoot" title="Six-pocket pool, ready to shoot" loading="lazy" decoding="async">
+        </a>
+        <a class="sample-card" href="/run/rebound/?item=ice-crystal#p_folds=12&amp;p_pieces=4&amp;p_radius=0.5&amp;p_meet=pass&amp;shot=33,1.5&amp;trails=all&amp;colors=peacock">
+          <img src="/images/preview/rebound/lace.webp" alt="A snowflake drawn by balls between mirrors" title="A snowflake drawn by balls between mirrors" loading="lazy" decoding="async">
+        </a>
+        <a class="sample-card" href="/run/rebound/?item=any-shape">
+          <img src="/images/preview/rebound/any-shape.webp" alt="Pool with pieces of many shapes" title="Pool with pieces of many shapes" loading="lazy" decoding="async">
+        </a>
+        <a class="sample-card" href="/run/rebound/?item=sunflower#p_turn=135&amp;p_fine=0.6&amp;p_rate=60&amp;p_speed=0.5&amp;p_slowing=0&amp;p_radius=1.2&amp;trails=1&amp;colors=peacock">
+          <img src="/images/preview/rebound/eight-arms.webp" alt="Eight arms of bullets from a turning gun" title="Eight arms of bullets from a turning gun" loading="lazy" decoding="async">
+        </a>
+        <a class="sample-card" href="/run/rebound/?item=ellipse#p_balls=30&amp;p_spread=30&amp;p_radius=0.5&amp;shot=80,1.5&amp;trails=20&amp;colors=aurora">
+          <img src="/images/preview/rebound/whispering.webp" alt="The paths of a fan of balls in an ellipse" title="The paths of a fan of balls in an ellipse" loading="lazy" decoding="async">
+        </a>
+      </section>
+      <button type="button" class="strip-nav strip-nav--next" aria-label="Scroll forward"></button>
+      <script>(function(){
+        var frame = document.currentScript.closest('.strip-frame');
+        var strip = frame.querySelector('.sample-strip');
+        function page(dir){ strip.scrollBy({ left: dir * strip.clientWidth * 0.9, behavior: 'smooth' }); }
+        frame.querySelector('.strip-nav--prev').addEventListener('click', function(){ page(-1); });
+        frame.querySelector('.strip-nav--next').addEventListener('click', function(){ page(1); });
+      })();</script>
+    </div>
+    
+    <section class="essay prose">
+    <h2>A Short History of Collisions</h2>
+    <p>Two balls hit, and a moment later they fly apart. What decides how fast each of them goes,
+    and where to? The question sounds small. It took the best minds of the 17th century to
+    answer it, and the answer led to the laws of motion, to the idea of energy, to an
+    explanation of heat, and in the end to chaos. Every scene in this app is one of the stops on
+    that way.</p>
+    <h3>Seven Rules, Mostly Wrong</h3>
+    <p>In 1644 the philosopher <strong>René Descartes</strong> printed seven rules for bodies that collide. He
+    had a good idea: that something in the world is passed on in a hit and never lost. But he
+    counted it without its direction, and so most of his rules are wrong. One of them says that
+    a small body can never move a larger one that is at rest, however fast it comes. Shoot at a
+    <a href="./heavy-and-light.html">heavy disk</a> and watch it move.</p>
+    <p>In 1668 the Royal Society in London asked for something better, and three answers came in
+    within a few months. <strong>John Wallis</strong> treated bodies that stay together after the hit.
+    <strong>Christopher Wren</strong>, better known for St Paul&#39;s Cathedral, and <strong>Christiaan Huygens</strong>
+    treated those that bounce back without loss, and the two of them found the same law.</p>
+    <p>Huygens had the most beautiful argument. Let a man on a boat make two equal balls collide
+    with equal speeds, and take for granted that they bounce back as they came. Now look at the
+    same hit from the bank, while the boat goes by. From there one ball seems to rest and the
+    other to come twice as fast, and after the hit they have changed places. Nobody has done
+    anything new, and yet a second law of nature has come out of the first. That is why in <a href="./cradle.html">the
+    cradle</a> the ball that comes stops, and the one that is hit leaves in its
+    place.</p>
+    <p>Huygens also saw that one more number is the same before and after such a hit: each mass
+    times the square of its speed, all added up. It took nearly two centuries until that number
+    was understood. Half of it is what we call the energy of motion, and <a href="./no-loss.html">a gas without
+    loss</a> keeps it forever.</p>
+    <h3>How Much a Ball Bounces</h3>
+    <p>Real balls lose something. <strong>Isaac Newton</strong> hung balls of several materials on long threads,
+    let them swing into each other, and measured how far they came back. In the <em>Principia</em> of
+    1687 he reports that they always part at the same share of the speed at which they met: for
+    glass, 15 parts in 16. That share is the <em>Bounce</em> on the <em>Physics</em> card, and the law is
+    still used for nearly everything that bounces in a computer game.</p>
+    <p>Billiards got a book of its own in 1835, by <strong>Gaspard-Gustave de Coriolis</strong>, who is
+    remembered today for the winds on a turning Earth. He worked out what a ball does when the
+    cue strikes it beside the middle, and what it does while it slides before it rolls. That
+    needs three dimensions, which this app does not have. But a hit beside the middle spins a
+    flat piece just the same: try <a href="./any-shape.html">pieces of any shape</a>.</p>
+    <h3>A Crowd of Collisions</h3>
+    <p>What if there are too many balls to follow? In 1860 <strong>James Clerk Maxwell</strong> gave up
+    following them, and asked instead how many go how fast. The answer is a curve that every gas
+    comes to by itself, from any start, and you can see it happen in <a href="./all-speeds.html">All
+    speeds</a>. It was one of the first laws of physics that speaks about
+    chances.</p>
+    <p><strong>Ludwig Boltzmann</strong> went on from there: he explained with collisions alone why <a href="./mixing.html">gases that
+    have mixed</a> do not part again. Many of his colleagues did not believe in
+    molecules at all. Then in 1905 <strong>Albert Einstein</strong> showed how to see their hits, in the
+    trembling of <a href="./heavy-disk.html">a larger grain</a> among them.</p>
+    <p>In 1957 <strong>Berni Alder</strong> and <strong>Thomas Wainwright</strong> let a computer go from hit to hit among a
+    few dozen to a few hundred hard balls that do nothing but bounce. To the surprise of many,
+    the balls settled into a crystal when they were packed closely enough, though nothing pulled
+    them together. Following colliding pieces by computer has been a way to do physics ever
+    since.</p>
+    <h3>A Table for Mathematicians</h3>
+    <p>Take away all balls but one, let it lose nothing, and ask only where it goes. <strong>George David
+    Birkhoff</strong> made this a part of mathematics in the 1920s. On a smooth table that bulges
+    outward everywhere, he showed, there are always ways that close, with any number of bounces
+    from two up. On <a href="./ellipse.html">the ellipse</a> and <a href="./circle.html">the circle</a> every other way
+    is orderly too.</p>
+    <p>For a while order was all that was known. In 1970 <strong>Yakov Sinai</strong> put <a href="./post.html">a round
+    post</a> on a table and proved that the ball then forgets where it came from. A few
+    years later <strong>Leonid Bunimovich</strong> found that no post is needed: two half circles joined by
+    straight lines, <a href="./stadium.html">the stadium</a>, do the same. And in 2001 he thought of <a href="./mushroom.html">the
+    mushroom</a>, where order and chaos share one table and never meet.</p>
+    <h3>Still Not Known</h3>
+    <p>You might think that by now all is known about a ball on a table. But draw a triangle, and
+    ask whether some shot in it comes back to its start and repeats forever. If all angles are
+    below 90°, one does: <strong>Giovanni Fagnano</strong> knew it in 1775. For a right angle it is proved as
+    well. In 2009 <strong>Richard Schwartz</strong> proved it with the help of a computer for a widest angle
+    up to 100°, and since 2018 the limit stands a little above 112°. Whether it is so for all
+    the triangles beyond that, nobody knows.</p>
+    <p>So shoot, and look closely. There is still something to find.</p>
+    </section>
+    <section class="page-list">
+      <h3>More about Billiards with Any Shape</h3>
+      <ul>
+        <li><a href="./six-pocket.html">Six-pocket pool</a> <a class="page-list-open" href="/run/rebound/?item=six-pocket" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./any-shape.html">Pool with any shape</a> <a class="page-list-open" href="/run/rebound/?item=any-shape" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./off-the-wall.html">Off the wall</a> <a class="page-list-open" href="/run/rebound/?item=off-the-wall" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./round-corners.html">Round ends</a> <a class="page-list-open" href="/run/rebound/?item=round-corners" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./heavy-and-light.html">Heavy and light</a> <a class="page-list-open" href="/run/rebound/?item=heavy-and-light" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./wall.html">The wall</a> <a class="page-list-open" href="/run/rebound/?item=wall" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./honeycomb.html">Honeycomb</a> <a class="page-list-open" href="/run/rebound/?item=honeycomb" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./stars.html">A field of stars</a> <a class="page-list-open" href="/run/rebound/?item=stars" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./blocks.html">Blocks</a> <a class="page-list-open" href="/run/rebound/?item=blocks" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./bars.html">Bars that spin</a> <a class="page-list-open" href="/run/rebound/?item=bars" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./no-loss.html">Nothing is lost</a> <a class="page-list-open" href="/run/rebound/?item=no-loss" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./circle.html">The circle</a> <a class="page-list-open" href="/run/rebound/?item=circle" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./ellipse.html">Two foci</a> <a class="page-list-open" href="/run/rebound/?item=ellipse" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./stadium.html">Stadium</a> <a class="page-list-open" href="/run/rebound/?item=stadium" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./mushroom.html">Mushroom</a> <a class="page-list-open" href="/run/rebound/?item=mushroom" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./post.html">The post</a> <a class="page-list-open" href="/run/rebound/?item=post" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./diamond.html">Walls that bulge in</a> <a class="page-list-open" href="/run/rebound/?item=diamond" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./ice-crystal.html">Ice crystal</a> <a class="page-list-open" href="/run/rebound/?item=ice-crystal" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./light-rays.html">Rays of light</a> <a class="page-list-open" href="/run/rebound/?item=light-rays" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./star-dance.html">Dance of the stars</a> <a class="page-list-open" href="/run/rebound/?item=star-dance" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./triangles.html">Ring of triangles</a> <a class="page-list-open" href="/run/rebound/?item=triangles" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./all-speeds.html">All speeds</a> <a class="page-list-open" href="/run/rebound/?item=all-speeds" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./mixing.html">Red and blue</a> <a class="page-list-open" href="/run/rebound/?item=mixing" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./door.html">The door</a> <a class="page-list-open" href="/run/rebound/?item=door" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./heavy-disk.html">The heavy disk</a> <a class="page-list-open" href="/run/rebound/?item=heavy-disk" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./clumps.html">Clumps</a> <a class="page-list-open" href="/run/rebound/?item=clumps" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./cradle.html">A row that touches</a> <a class="page-list-open" href="/run/rebound/?item=cradle" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./two-by-two.html">Two in, two out</a> <a class="page-list-open" href="/run/rebound/?item=two-by-two" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./whip.html">The whip</a> <a class="page-list-open" href="/run/rebound/?item=whip" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./burst.html">The burst</a> <a class="page-list-open" href="/run/rebound/?item=burst" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./both-ways.html">Both ways around</a> <a class="page-list-open" href="/run/rebound/?item=both-ways" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./sunflower.html">Sunflower</a> <a class="page-list-open" href="/run/rebound/?item=sunflower" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./spiral-arms.html">Spiral arms</a> <a class="page-list-open" href="/run/rebound/?item=spiral-arms" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./echo.html">The echo</a> <a class="page-list-open" href="/run/rebound/?item=echo" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./making-room.html">Making room</a> <a class="page-list-open" href="/run/rebound/?item=making-room" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./gun.html">A gun: out through the border</a> <a class="page-list-open" href="/run/rebound/?item=gun" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./gun-bounce.html">A gun: gone soon after a hit</a> <a class="page-list-open" href="/run/rebound/?item=gun-bounce" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./gun-bars.html">A gun: gone at the border</a> <a class="page-list-open" href="/run/rebound/?item=gun-bars" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+        <li><a href="./gun-energy.html">A gun with energy</a> <a class="page-list-open" href="/run/rebound/?item=gun-energy" title="Open in Billiards with Any Shape" aria-label="Open in Billiards with Any Shape">↗</a></li>
+      </ul>
+    </section>
+    <hr>
+    <footer>
+      <p>© Doctor Iota.
+        <small>
+          <a href="../privacy.html">Privacy policy</a> ·
+          <a href="https://github.com/dr4iota/dr4iota.github.io/releases">Releases</a>
+        </small>
+      </p>
+      <small class="build-info">Built 2026-12-31 21:44 UTC · v0.6.2.279 · d9d29766</small>
+    </footer>
+    <!-- AdSense disabled — uncomment to re-enable
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-5400548434612970"
+         data-ad-slot="5745481735"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+  </div>
+</body>
+</html>

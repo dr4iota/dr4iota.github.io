@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" type="image/webp" href="/run/packing/images/nesting/app-icon-96.webp">
+  <title>Penrose Tiling — Tangram &amp; Nesting Puzzles</title>
+  <meta name="description" content="Tangrams and other puzzles of fitting and turning wooden pieces by hand.">
+  <link rel="canonical" href="https://driota.xyz/nesting/penrose-tiling.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Penrose Tiling — Tangram &amp; Nesting Puzzles">
+  <meta property="og:description" content="Tangrams and other puzzles of fitting and turning wooden pieces by hand.">
+  <meta property="og:url" content="https://driota.xyz/nesting/penrose-tiling.html">
+  <meta property="og:image" content="https://driota.xyz/run/packing/images/nesting/app-icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Penrose Tiling — Tangram &amp; Nesting Puzzles">
+  <meta name="twitter:description" content="Tangrams and other puzzles of fitting and turning wooden pieces by hand.">
+  <meta name="twitter:image" content="https://driota.xyz/run/packing/images/nesting/app-icon-512.png">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../katex/katex.min.css">
+  <link rel="stylesheet" href="../app-accents.css">
+  <!-- AdSense disabled — uncomment to re-enable
+  <meta name="google-adsense-account" content="ca-pub-5400548434612970">
+  <script
+     async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5400548434612970"
+     crossorigin="anonymous"></script>
+  -->
+  <!-- Cloudflare Web Analytics — cookieless, no PII (see misc/website/privacy.md
+       → "Analytics and ads"). Injected into <head> of every rendered site page
+       (shell + homepage) via the ANALYTICS_HEAD placeholder. The token is public (it ships in
+       page HTML) — config, not a secret. To disable, wrap the <script> in an HTML
+       comment. -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": "0117ae5b1fac4c61a5d166f39cb61fee"}'></script>
+</head>
+<body class="app-nesting">
+  <div class="container">
+    <nav class="topnav">
+      <a href="../">← Doctor Iota</a>
+      <span class="spacer"></span>
+      <a href="https://www.youtube.com/@driota">YouTube</a>
+      <a href="https://www.instagram.com/driota.xyz/">Instagram</a>
+      <a href="https://www.tiktok.com/@driota.xyz">TikTok</a>
+      <a href="https://groups.google.com/g/driota">Google Group</a>
+      <a href="https://driota.xyz/feedback.html">Drop a Note</a>
+      <a href="https://github.com/dr4iota/dr4iota.github.io/releases">Releases</a>
+    </nav>
+    <article class="prose">
+    <div class="open-in-app"><a class="btn btn-sm primary" href="/run/nesting/?group=penrose-tiling">Open in Tangram &amp; Nesting Puzzles →</a></div>
+    <h1>Penrose Tiling — Tangram &amp; Nesting Puzzles</h1>
+    <p><strong>Penrose Tiling</strong> asks you to fill a patch with pieces from three of Penrose&#39;s tilings, with
+    no gap.</p>
+    <h2>Where it comes from</h2>
+    <p>Roger Penrose published his aperiodic tilings in 1974. The first tiling uses pentagons,
+    pentagrams, thin rhombs and boats. Its rooms are cut from a drawing on Wikimedia Commons
+    (public domain, by Inductiveload). The second uses kites and darts, and its rooms are built
+    by deflation, the subdivision rule of Rich Schwartz&#39;s &quot;Penrose Tiling Basics&quot; (2007), section
+    2. The third uses thick and thin rhombs. Its rooms are patches of de Bruijn&#39;s pentagrid
+    (1981), a way to build the tiling from five families of parallel lines.</p>
+    <h2>How to play</h2>
+    <p>Each level uses one set. The rhomb and kite levels have two kinds of piece, and the first
+    tiling has four. No piece turns over here. There are nine levels: rhombs of 5, 8 and 15
+    tiles, the first tiling with 19, 29 and 40 pieces, and kites and darts with 19, 29 and 40
+    pieces.</p>
+    <h2>The math</h2>
+    <p>Here <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">φ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.1572em;vertical-align:-0.25em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">5</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+    c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+    c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+    c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+    s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+    c69,-144,104.5,-217.7,106.5,-221
+    l0 -0
+    c5.3,-9.3,12,-14,20,-14
+    H400000v40H845.2724
+    s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+    c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+    M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span><span class="mclose">)</span><span class="mord">/2</span></span></span></span> is the golden ratio. The thick rhomb has angles of 72 and
+    108 degrees, and the thin one has 36 and 144. The sides of both rhombs have one length. A
+    kite has sides <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">φ</span></span></span></span> and 1, with angles of 72, 72, 72 and 144 degrees. A dart has sides 1
+    and <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">φ</span></span></span></span>, with angles of 36, 72, 36 and 216 degrees.</p>
+    <p>In a large tiling by the two rhombs, the thick ones come to about <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">φ</span></span></span></span> times the thin
+    ones. No shift of the plane carries a Penrose tiling onto itself, so the pattern never
+    repeats.</p>
+    </article>
+    <hr>
+    <footer>
+      <p>© Doctor Iota.
+        <small>
+          <a href="../privacy.html">Privacy policy</a> ·
+          <a href="https://github.com/dr4iota/dr4iota.github.io/releases">Releases</a>
+        </small>
+      </p>
+      <small class="build-info">Built 2026-12-31 21:44 UTC · v0.6.1.5 · d9d29766</small>
+    </footer>
+    <!-- AdSense disabled — uncomment to re-enable
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-5400548434612970"
+         data-ad-slot="5745481735"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+  </div>
+</body>
+</html>
