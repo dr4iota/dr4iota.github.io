@@ -1,0 +1,17 @@
+{
+  "app": "academy",
+  "channels": {
+    "play": {
+      "version": "0.4.0",
+      "gitCommitHash": "02d5d580",
+      "url": "https://play.google.com/store/apps/details?id=xyz.driota.trikona"
+    },
+    "oid": {},
+    "fire": {},
+    "winstore": {
+      "version": "0.4.0",
+      "gitCommitHash": "02d5d580",
+      "url": "https://apps.microsoft.com/detail/9MTC06546DVL"
+    }
+  }
+}

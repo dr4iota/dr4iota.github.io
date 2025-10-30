@@ -1,0 +1,1 @@
+import{j as e}from"./react-vendor-Dj1QuSz7.js";import{aw as o,ax as s,ay as n}from"./driota-common-view-BPM2_a3t.js";import{M as t,r as m,a as i}from"./markdown-C6-t9rqf.js";function x({content:a}){const r=o();return e.jsx(t,{remarkPlugins:[m,i],rehypePlugins:[n,r],components:{a:s},children:a})}export{x as default};

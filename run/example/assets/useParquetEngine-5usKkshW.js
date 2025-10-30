@@ -1,0 +1,1 @@
+import"./react-vendor-DGo2L9b6.js";import{B as e,C as r}from"./driota-common-view-DUAuK3-J.js";import{v as s}from"./driota-common-base-fh4DUtQ8.js";import{e as n,s as o}from"./virtual_conduit-unJWZV5O.js";import"./other-u3SM9zUd.js";const t=e("parquet",{files:n.parquet,spawnWorker:o}),a=s(t);function q(){return{engine:a,status:r(t).state}}export{q as u};
