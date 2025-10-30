@@ -1,0 +1,1 @@
+import{j as r}from"./react-vendor-DGo2L9b6.js";import{M as a}from"./driota-common-view-C-z3gi_O.js";import{M as e}from"./markdown-DbZE031Y.js";function i({content:n}){return r.jsx(e,{allowedElements:["p","strong","em","a"],unwrapDisallowed:!0,components:{a,p:({children:o})=>r.jsx(r.Fragment,{children:o})},children:n})}export{i as default};

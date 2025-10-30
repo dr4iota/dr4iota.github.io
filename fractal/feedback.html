@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" type="image/webp" href="/run/gallery/images/fractal/app-icon-96.webp">
+  <title>Help us improve Fantastic Fractals</title>
+  <meta name="description" content="Tell us what we can improve: choose one to three, then send.">
+  <link rel="canonical" href="https://driota.xyz/fractal/feedback.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Help us improve Fantastic Fractals">
+  <meta property="og:description" content="Tell us what we can improve: choose one to three, then send.">
+  <meta property="og:url" content="https://driota.xyz/fractal/feedback.html">
+  <meta property="og:image" content="https://driota.xyz/run/gallery/images/fractal/app-icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Help us improve Fantastic Fractals">
+  <meta name="twitter:description" content="Tell us what we can improve: choose one to three, then send.">
+  <meta name="twitter:image" content="https://driota.xyz/run/gallery/images/fractal/app-icon-512.png">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../katex/katex.min.css">
+  <link rel="stylesheet" href="../app-accents.css">
+  <!-- AdSense disabled — uncomment to re-enable
+  <meta name="google-adsense-account" content="ca-pub-5400548434612970">
+  <script
+     async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5400548434612970"
+     crossorigin="anonymous"></script>
+  -->
+  <!-- Cloudflare Web Analytics — cookieless, no PII (see misc/website/privacy.md
+       → "Analytics and ads"). Injected into <head> of every rendered site page
+       (shell + homepage) via the ANALYTICS_HEAD placeholder. The token is public (it ships in
+       page HTML) — config, not a secret. To disable, wrap the <script> in an HTML
+       comment. -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": "0117ae5b1fac4c61a5d166f39cb61fee"}'></script>
+</head>
+<body class="app-fractal">
+  <div class="container">
+    <nav class="topnav">
+      <a href="../">← Doctor Iota</a>
+      <span class="spacer"></span>
+      <a href="https://www.youtube.com/@driota">YouTube</a>
+      <a href="https://www.instagram.com/driota.xyz/">Instagram</a>
+      <a href="https://www.tiktok.com/@driota.xyz">TikTok</a>
+      <a href="https://groups.google.com/g/driota">Google Group</a>
+      <a href="https://driota.xyz/feedback.html">Drop a Note</a>
+      <a href="https://github.com/dr4iota/dr4iota.github.io/releases">Releases</a>
+    </nav>
+    <article class="prose">
+    <link rel="stylesheet" href="../feedback.css">
+    <h1>Help us improve Fantastic Fractals</h1>
+    <p>Tell us what we can improve: choose one to three, then send.</p>
+    <p>For the app as a whole: <a class="fb-related" href="../gallery/feedback.html">Math Art Gallery</a></p>
+    <script>for (const a of document.querySelectorAll("a.fb-related")) a.href += location.search;</script>
+    <form id="feedback" class="feedback" novalidate>
+    <noscript><p>The form needs JavaScript.</p></noscript>
+    </form>
+    <script type="application/json" id="feedback-data">{"app":"fractal","endpoint":"https://script.google.com/macros/s/AKfycbxEuOuSa7dbHGathhBsrErMY3Kr_XmkqoYUzZ6XgYnfYb8eScP5mayNiV2f34LuhRs9/exec","title":"Help us improve Fantastic Fractals","intro":"Tell us what we can improve: choose one to three, then send.","nickname":"What should we call you?","most":3,"sections":[{"title":"Exploring","entries":[{"id":"VIEW_ZOOM","label":"Zooming and panning feel wrong"},{"id":"VIEW_POINTS","label":"Dragging a fractal's points is hard"},{"id":"VIEW_SLOW","label":"Slow to draw, or uses too much battery"},{"id":"VIEW_BLURRY","label":"The picture looks blurry or blocky when I zoom in"},{"id":"VIEW_LOST","label":"I got lost and could not get back to a good view"},{"id":"VIEW_BROKEN","label":"Something is broken","detail":"Which fractal, and what happened?"}]},{"title":"Colors","entries":[{"id":"COLOR_SCHEMES","label":"More color schemes","detail":"What kind?"},{"id":"COLOR_EDIT","label":"Making my own coloring is confusing"},{"id":"COLOR_PICTURES","label":"Coloring with a picture is confusing"}]},{"title":"The collection","entries":[{"id":"ITEMS_MORE","label":"More fractals","detail":"Which?"},{"id":"ITEMS_FIND","label":"A fractal is hard to find in the menu"},{"id":"ITEMS_MATH","label":"The math pages are too hard, or too thin"},{"id":"ITEMS_ANIMATE","label":"Animations of a fractal changing"}]},{"title":"Sharing and saving","entries":[{"id":"SHARE_LINK","label":"A shared link did not open the same view"},{"id":"SAVE_IMAGE","label":"Exporting an image did not do what I expected"},{"id":"SAVE_SIZES","label":"I need other image sizes or formats","detail":"Which?"}]}],"comment":"Anything else?","done":"Thank you. It is on its way."}</script>
+    <script type="module" src="../feedback.js"></script>
+    <p><small>What you send goes to a spreadsheet only the developer reads: the entries you tick, what you type, your nickname or a random id kept in this browser, the version an app's link names, and this device's time zone and language. See the <a href="../privacy.html">privacy policy</a>.</small></p>
+    </article>
+    <hr>
+    <footer>
+      <p>© Doctor Iota.
+        <small>
+          <a href="../privacy.html">Privacy policy</a> ·
+          <a href="https://github.com/dr4iota/dr4iota.github.io/releases">Releases</a>
+        </small>
+      </p>
+      <small class="build-info">Built 2026-12-04 21:41 UTC · v0.6.1.7 · dd0dfdd3</small>
+    </footer>
+    <!-- AdSense disabled — uncomment to re-enable
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-5400548434612970"
+         data-ad-slot="5745481735"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+  </div>
+</body>
+</html>
