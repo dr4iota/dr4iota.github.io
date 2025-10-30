@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" type="image/webp" href="/run/gallery/images/kaleido/app-icon-96.webp">
+  <title>How to use Tiling Patterns &amp; Symmetry</title>
+  <meta name="description" content="Wallpaper symmetry and hyperbolic tilings, explored on one canvas.">
+  <link rel="canonical" href="https://driota.xyz/kaleido/app-usage.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="How to use Tiling Patterns &amp; Symmetry">
+  <meta property="og:description" content="Wallpaper symmetry and hyperbolic tilings, explored on one canvas.">
+  <meta property="og:url" content="https://driota.xyz/kaleido/app-usage.html">
+  <meta property="og:image" content="https://driota.xyz/run/gallery/images/kaleido/app-icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to use Tiling Patterns &amp; Symmetry">
+  <meta name="twitter:description" content="Wallpaper symmetry and hyperbolic tilings, explored on one canvas.">
+  <meta name="twitter:image" content="https://driota.xyz/run/gallery/images/kaleido/app-icon-512.png">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../katex/katex.min.css">
+  <link rel="stylesheet" href="../app-accents.css">
+  <!-- AdSense disabled — uncomment to re-enable
+  <meta name="google-adsense-account" content="ca-pub-5400548434612970">
+  <script
+     async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5400548434612970"
+     crossorigin="anonymous"></script>
+  -->
+  <!-- Cloudflare Web Analytics — cookieless, no PII (see misc/website/privacy.md
+       → "Analytics and ads"). Injected into <head> of every rendered site page
+       (shell + homepage) via the ANALYTICS_HEAD placeholder. The token is public (it ships in
+       page HTML) — config, not a secret. To disable, wrap the <script> in an HTML
+       comment. -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": "0117ae5b1fac4c61a5d166f39cb61fee"}'></script>
+</head>
+<body class="app-kaleido">
+  <div class="container">
+    <nav class="topnav">
+      <a href="../">← Doctor Iota</a>
+      <span class="spacer"></span>
+      <a href="https://www.youtube.com/@driota">YouTube</a>
+      <a href="https://www.instagram.com/driota.xyz/">Instagram</a>
+      <a href="https://www.tiktok.com/@driota.xyz">TikTok</a>
+      <a href="https://groups.google.com/g/driota">Google Group</a>
+      <a href="https://driota.xyz/feedback.html">Drop a Note</a>
+      <a href="https://github.com/dr4iota/dr4iota.github.io/releases">Releases</a>
+    </nav>
+    <article class="prose">
+    <h1>How to use Tiling Patterns &amp; Symmetry</h1>
+    <h3>Two ways to move, and why there are two</h3>
+    <p>Every other viewer in this family has one camera. Tiling Kaleidoscope has two, and once you
+    know that, everything else about the controls makes sense.</p>
+    <h3>A one-minute first tour</h3>
+    <p>If you would rather learn by trying things, start here:</p>
+    <ol>
+    <li>Drag with one finger or the left mouse button. You are traveling across the
+    tiling, not sliding a sheet of paper.</li>
+    <li>Pinch or scroll. The frame grows or shrinks, but your place in the tiling
+    does not change.</li>
+    <li>Open the side menu and choose <code>{7,3}</code> from <strong>Saddles and horizons</strong>. This is
+    the clearest starting view of a curved tiling.</li>
+    <li>Open <strong>Preset</strong> in the Controls pane and try <code>Tile outline</code>, then <code>Star</code>.
+    The world stays the same; only the design printed on it changes. Then try
+    another <strong>Projection</strong>, the card before it: the same world, drawn another way.</li>
+    <li>Move the <strong>rotation</strong> slider at the top of the Controls pane, and the tiling
+    turns. With a keyboard, <code>[</code> and <code>]</code> turn it by one step of its symmetry.</li>
+    <li>Double-tap or double-click empty space to return home.</li>
+    </ol>
+    <p>The two answer different questions: the <strong>side menu</strong> asks &quot;which world am
+    I in?&quot; and the <strong>Controls pane</strong> asks &quot;how is that world drawn?&quot;</p>
+    <h3>Six useful words</h3>
+    <ul>
+    <li>A <strong>tile</strong> is one shape in the pattern. A <strong>tiling</strong> covers a surface with
+    tiles without gaps or overlaps.</li>
+    <li><strong>Regular</strong> means that all sides have equal length and all corners have equal
+    angles, measured within the geometry being used.</li>
+    <li>A <strong>symmetry</strong> is a move, such as a slide, turn, or reflection, that leaves
+    the complete pattern looking unchanged.</li>
+    <li>A <strong>sketch</strong> is a drawing of your own, which those symmetries repeat over the
+    whole tiling.</li>
+    <li>A <strong>projection</strong> or <strong>model</strong> is one way to draw the curved world on a flat
+    screen. Different projections preserve different features.</li>
+    <li>The <strong>horizon</strong> is the boundary shown around some projections. It is
+    infinitely far away and is not an edge of the world.</li>
+    </ul>
+    <p>The curved scenes show a world with <strong>no zoom</strong>. That sounds odd, so here is what
+    it means. A hyperbolic plane has a built-in size: its heptagons are a
+    <em>particular</em> size, the way a meter is a particular length. You can travel closer
+    to any heptagon or move into its center, but you cannot scale the world so that
+    every distance becomes twice as large. Making the picture bigger is a separate
+    act, like holding a magnifying glass over a map: it does not move you, it just
+    enlarges what you are already looking at.</p>
+    <p>So the two controls are:</p>
+    <ul>
+    <li><strong>Travel:</strong> you move through the world. Tiles slide past you and new ones
+    arrive from the horizon forever.</li>
+    <li><strong>Frame:</strong> you enlarge or shift the <em>picture</em> of the world, magnifying glass
+    style. Use it to inspect the crowd of tiles near the horizon without leaving
+    your current location.</li>
+    </ul>
+    <p>Traveling toward the rim never gets you there. The rim is infinitely far away.
+    That is not the app running out of room; it is what infinity looks like when it
+    has been drawn on a screen.</p>
+    <p>The flat scenes have no such distinction: there, one finger pans and two fingers
+    zoom, exactly as you would expect.</p>
+    <p>An everyday comparison may help. Walking toward a poster changes your position;
+    using a magnifying glass changes only the picture reaching your eye. <strong>Travel</strong>
+    is the walk. <strong>Frame</strong> is the magnifying glass. They may look similar for a
+    moment, but only traveling carries you to a new tile.</p>
+    <h3>Touch</h3>
+    <ul>
+    <li><strong>Travel:</strong> drag with one finger.</li>
+    <li><strong>Frame:</strong> pinch with two fingers to magnify, or drag with two fingers to shift
+    the picture.</li>
+    <li><strong>Turn the pattern:</strong> move the <strong>rotation</strong> slider. See below.</li>
+    <li><strong>Reset:</strong> double-tap an empty area to fly home.</li>
+    </ul>
+    <h3>Mouse and trackpad</h3>
+    <ul>
+    <li><strong>Travel:</strong> click and drag.</li>
+    <li><strong>Frame:</strong> scroll to magnify. To shift the picture, hold <strong>Shift</strong> and drag,
+    or drag with the middle or right button. A mouse has no second finger, so these
+    stand in for the two-finger gesture.</li>
+    <li><strong>Turn the pattern:</strong> move the <strong>rotation</strong> slider, or press <code>[</code> and <code>]</code>.</li>
+    <li><strong>Reset:</strong> double-click an empty area.</li>
+    </ul>
+    <h3>Turning</h3>
+    <p>The <strong>rotation</strong> slider at the top of the Controls pane turns the tiling. A flat
+    tiling turns about the middle of the view, and a curved one about the center of
+    its disk. Traveling keeps the turn you chose.</p>
+    <p>With a keyboard, <code>[</code> and <code>]</code> turn by one step of the tiling&#39;s symmetry: a seventh
+    of a turn on <code>{7,3}</code>, a fifth on <code>{5,4}</code>. From the home view, where a tile sits in
+    the middle, each step brings the pattern back onto itself, which is a satisfying
+    way to feel what &quot;7-fold symmetry&quot; actually means.</p>
+    <h3>Choosing what you are looking at</h3>
+    <p>The <strong>side menu</strong> (the ☰ button, left) chooses the world. <strong>Floors and
+    honeycombs</strong> holds the flat kaleidoscopes; <strong>Saddles and horizons</strong> holds the
+    curved worlds: pick one and it is shown through whichever picture you are
+    already using.</p>
+    <p>The <strong>Controls pane</strong> chooses how the world is drawn. On a curved scene its
+    <strong>Projection</strong> card shows the pictures: pick one and it shows the tiling you are
+    already in. So the side menu and the pane each change one thing and hold the other
+    still: you can compare tilings without the picture changing, or pictures without the
+    world changing. The cards after it choose the design; on an upright screen they pair
+    up in rows (Projection with Preset, Shape with Sketch), and an open card&#39;s choices
+    show under its row. The flat scenes have no Projection card because the flat plane
+    needs no projecting: what you see is the plane itself. Each scene has its own help
+    page under the ? menu explaining its tiling and, for the curved ones, the particular
+    way its picture distorts.</p>
+    <p>After it the design is chosen in four steps, each building on the ones before:</p>
+    <ul>
+    <li><strong>Preset</strong> is a ready-made design to start from: plain paper, the tiles&#39; or the
+    mirrors&#39; outlines, a star in every tile, a checkerboard and more. Picking one sets
+    everything below it, and you can change any of it afterwards.</li>
+    <li><strong>Shape</strong> says what the design is made on. <em>Tiles</em> treats each whole tile as one
+    shape. <em>Triangles</em> treats each of the small mirror triangles as one. <em>Split</em> cuts
+    every triangle in two parts, at the tile&#39;s center or at its corner, and the mirrors
+    close the cut into a star or a polygon in each tile. Two sliders say how far the cut
+    reaches along the triangle&#39;s two sides; choose <em>Bent</em> and a third gives each triangle
+    a point of its own, which doubles the star&#39;s points. Under them, <em>Regions</em> says
+    whether the shapes are all one region or two: every other tile (a checkerboard) or
+    every other triangle. A split triangle is always its two parts.</li>
+    <li><strong>Coloring</strong> opens a page with a tab for each region, and three stages in each:<ul>
+    <li><em>Fill</em>: <strong>Default</strong> is the app&#39;s own shading for that region, in the theme&#39;s
+    colors. <strong>Solid</strong> is one color, and <strong>Gradient</strong> two; each starts on the Default&#39;s
+    colors and follows light and dark until you pick your own. After them come the
+    palettes, the same ones the fractals use, and your own. The last tile, <strong>New or
+    manage…</strong>, makes one from the fill in place or opens one of yours to edit, the tiling
+    showing each change; My Studio keeps them too. A gradient or a palette on triangles runs
+    <em>From</em> one of three places: the tile&#39;s center, the middle of its edge, or its
+    corner. Its <strong>In</strong> button stretches and shifts it (stretch it and it repeats in
+    bands); <strong>Out</strong> changes its tone.</li>
+    <li><em>Texture</em>: <strong>Picture…</strong>, <strong>Drawing…</strong> (one of yours from My Studio) or
+    <strong>Pattern…</strong> laid over the fill; the one in place has its own tile after <strong>None</strong>,
+    and each of the three opens its choice again for another. It is fitted to the
+    region&#39;s shape, and the small preview under it outlines that shape on the picture:
+    drag, pinch or turn it there to choose what shows.</li>
+    <li><em>Overlay</em>: <strong>Shade</strong> darkens or lightens toward the shape&#39;s edge, and <strong>Rim</strong>
+    draws a line along it. So an outline is just a rim. On triangles the rim has a
+    width for each kind of edge (the tile&#39;s own edge, the two mirrors, the cut), and a
+    width of none leaves that edge out.</li>
+    </ul>
+    </li>
+    <li><strong>Sketch</strong> is for drawing on the tiling yourself, over everything else.</li>
+    </ul>
+    <p>A checkerboard is only offered where the geometry allows it, and is grayed out where
+    it does not, because &quot;there is no such coloring for this tiling&quot; is a genuine fact
+    about the shape rather than a missing feature: it needs an even number of tiles
+    meeting at each corner. <code>{5,4}</code> has it; <code>{7,3}</code> cannot.</p>
+    <p>The names in braces are counting instructions. In <code>{7,3}</code>, every tile has seven
+    sides and three tiles meet at each corner. In <code>{4,5}</code>, the tiles are squares and
+    five meet at each corner. Try counting with the line-only <code>Tile outline</code> preset
+    if a design makes the tile boundaries hard to see.</p>
+    <p>The names beginning with a star describe mirror symmetry. For example, <code>*632</code>
+    has three important rotation points: one that repeats after one-sixth of a turn,
+    one after one-third, and one after one-half. You do not need to memorize these
+    names to use the app; they are labels that let the help pages connect the
+    picture to standard mathematical notation.</p>
+    <h3>Drawing your own</h3>
+    <p>Open the <strong>Sketch</strong> card, choose <code>New or manage…</code>, and you can draw straight onto
+    the tiling; every mark is instantly repeated everywhere the symmetry says it should
+    be. That has its own help page, <em>Sketching on the tiling</em>, which is worth reading
+    first: the surface you draw on is smaller and stranger than it looks.</p>
+    <h3>If the view becomes confusing</h3>
+    <ul>
+    <li><strong>Dragging moves the frame instead of the world:</strong> on touch, use one finger
+    for travel and two for the frame. With a mouse, release <strong>Shift</strong> and use the
+    left button.</li>
+    <li><strong>A choice is grayed out:</strong> pause on its explanation. Some colorings are
+    mathematically impossible on the current tiling; choosing another scene can
+    make them available.</li>
+    <li><strong>A custom drawing looks mirrored many times:</strong> that is the normal
+    kaleidoscope mode. The <em>Sketching on the tiling</em> page explains how to use the
+    whole tile when you want an asymmetric design.</li>
+    </ul>
+    <p>A shared link carries the scene, the design, and exactly where you have traveled to:
+    whoever opens it arrives at the same place in the same world, looking the same way.</p>
+    <h3>Around the gallery</h3>
+    <p>The ☰ side menu starts with the gallery&#39;s own pages: <strong>The Lobby</strong>, where every app begins,
+    <strong>My Studio</strong> and, in the installed app, <strong>My Wallet</strong>. Under them, the app you are in lists
+    its own items, and each other app has a row that opens it. In the installed app, the Home
+    button goes back to the Lobby.</p>
+    <h3>The Controls pane</h3>
+    <p>The Controls pane sits beside the art, or below it on an upright screen, and the header&#39;s
+    panel button moves it to the other side. Its <strong>Coloring</strong> row opens the coloring page, and
+    <strong>‹ Controls</strong> comes back.</p>
+    <h3>Coloring</h3>
+    <p>The coloring page has a tab for each region of the art. In each, choose a fill from the
+    palettes, the same in every app, and your own. The last tile, <strong>New or manage…</strong>, makes a
+    palette of your own from the one in place, or opens one of yours to edit, the art showing
+    each change. Under <strong>Texture</strong>, a picture, one of your drawings or a pattern can lie over
+    the region.</p>
+    <h3>My Studio</h3>
+    <p>My Studio keeps what you color the art with, the same in every app, in four tabs:
+    <strong>Palettes</strong>, yours above the built-in ones; <strong>Pictures</strong>, your own (imported in the
+    installed app) above the ones that come with the gallery; <strong>Drawings</strong>, made with its
+    drawing tool; and <strong>Colorings</strong>, saved from a fractal, to open again.</p>
+    <h3>Export and share</h3>
+    <p><strong>Export image</strong>, the button at the top left of the art or the header&#39;s <strong>Sharing</strong> menu,
+    saves the view as a picture. Choose its aspect, from the screen&#39;s to a wallpaper&#39;s, its size,
+    and JPEG or PNG, with a title and credits if you like. An export at the natural size is
+    always free; other sizes use the free exports, until Unlimited Import &amp; Export lifts the
+    limit.</p>
+    <p><strong>Share link</strong>, in the same menu, shares a link to exactly what you see, or copies it:
+    whoever opens it arrives at the same art, view and colors.</p>
+    <h3>Full screen and theme</h3>
+    <p>The full-screen button on the art shows it alone; <strong>Esc</strong> or the button again brings the
+    rest back. The sun or moon in the header switches between the light and the dark theme.</p>
+    <h3>Three guided challenges</h3>
+    <p>Once the controls feel natural, try these:</p>
+    <ol>
+    <li><strong>Find the horizon.</strong> In the Poincaré disk, travel toward the rim for a while.
+    Watch tiny tiles grow as they approach the center while new tiny tiles take
+    their place. The rim never gets closer.</li>
+    <li><strong>Compare two maps.</strong> Keep the <code>{7,3}</code> tiling and switch between Poincaré and
+    Klein. Which view preserves the shape of a corner? Which makes tile edges
+    look straight?</li>
+    <li><strong>Test a coloring.</strong> Try <code>Checkerboard</code> on <code>{5,4}</code> and <code>{7,3}</code>. Count the
+    tiles around a corner and explain why alternating two colors succeeds only
+    when that count is even.</li>
+    </ol>
+    </article>
+    <hr>
+    <footer>
+      <p>© Doctor Iota.
+        <small>
+          <a href="../privacy.html">Privacy policy</a> ·
+          <a href="https://github.com/dr4iota/dr4iota.github.io/releases">Releases</a>
+        </small>
+      </p>
+      <small class="build-info">Built 2026-12-07 17:53 UTC · v0.6.2 · 281ef4b1</small>
+    </footer>
+    <!-- AdSense disabled — uncomment to re-enable
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-5400548434612970"
+         data-ad-slot="5745481735"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+  </div>
+</body>
+</html>
