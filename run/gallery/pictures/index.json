@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "pictures": [
+    {
+      "id": "b-maple",
+      "file": "maple.jpg",
+      "title": "Maple in autumn",
+      "credit": "Photo by Doctor Iota",
+      "license": "All rights reserved, as the code (LICENSE)",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "b-breakfast",
+      "file": "breakfast.jpg",
+      "title": "Breakfast",
+      "credit": "Photo by Doctor Iota",
+      "license": "All rights reserved, as the code (LICENSE)",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "b-fox",
+      "file": "fox.jpg",
+      "title": "Fox",
+      "credit": "Artwork by the Doctor Iota team, photographed by Doctor Iota",
+      "license": "All rights reserved, as the code (LICENSE)",
+      "width": 1024,
+      "height": 1024,
+      "crops": [
+        { "id": "face", "name": "Face", "shape": "circle", "x": 0.047, "y": 0.109, "size": 0.17, "turn": 0 },
+        { "id": "head", "name": "Head", "shape": "square", "x": 0.066, "y": 0.222, "size": 0.25, "turn": 0 }
+      ]
+    },
+    {
+      "id": "b-cardinal",
+      "file": "cardinal.jpg",
+      "title": "Cardinal",
+      "credit": "Artwork by the Doctor Iota team, photographed by Doctor Iota",
+      "license": "All rights reserved, as the code (LICENSE)",
+      "width": 768,
+      "height": 1024,
+      "crops": [
+        { "id": "head", "name": "Head", "shape": "circle", "x": 0.09, "y": 0.35, "size": 0.155, "turn": 0 },
+        { "id": "bird", "name": "Bird", "shape": "square", "x": 0.084, "y": 0.06, "size": 0.36, "turn": 0 }
+      ]
+    },
+    {
+      "id": "b-snowman",
+      "file": "snowman.jpg",
+      "title": "Snowman",
+      "credit": "Artwork by the Doctor Iota team, photographed by Doctor Iota",
+      "license": "All rights reserved, as the code (LICENSE)",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "b-apple-pear",
+      "file": "apple-pear.jpg",
+      "title": "Apple and pear",
+      "credit": "Artwork by the Doctor Iota team, photographed by Doctor Iota",
+      "license": "All rights reserved, as the code (LICENSE)",
+      "width": 1024,
+      "height": 768,
+      "crops": [
+        { "id": "apple", "name": "Apple", "shape": "circle", "x": -0.192, "y": -0.172, "size": 0.21, "turn": 0 },
+        { "id": "pear", "name": "Pear", "shape": "square", "x": 0.174, "y": 0.004, "size": 0.322, "turn": 0 }
+      ]
+    },
+    {
+      "id": "b-watercolor",
+      "file": "watercolor.jpg",
+      "title": "Watercolor rounds",
+      "credit": "Artwork by the Doctor Iota team, photographed by Doctor Iota",
+      "license": "All rights reserved, as the code (LICENSE)",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "b-palm",
+      "file": "palm.jpg",
+      "title": "Palm by night",
+      "credit": "Artwork by the Doctor Iota team, photographed by Doctor Iota",
+      "license": "All rights reserved, as the code (LICENSE)",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "b-portrait",
+      "file": "portrait.jpg",
+      "title": "Portrait in patterns",
+      "credit": "Artwork by the Doctor Iota team, photographed by Doctor Iota",
+      "license": "All rights reserved, as the code (LICENSE)",
+      "width": 768,
+      "height": 1024,
+      "crops": [
+        { "id": "face", "name": "Face", "shape": "circle", "x": -0.048, "y": -0.047, "size": 0.244, "turn": 0 },
+        { "id": "flower", "name": "Flower", "shape": "circle", "x": -0.263, "y": 0.31, "size": 0.098, "turn": 0 }
+      ]
+    }
+  ]
+}

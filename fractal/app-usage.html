@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" type="image/webp" href="/run/gallery/images/fractal/app-icon-96.webp">
+  <title>How to use Fantastic Fractals</title>
+  <meta name="description" content="Explore the beauty of generated fractals interactively.">
+  <link rel="canonical" href="https://driota.xyz/fractal/app-usage.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="How to use Fantastic Fractals">
+  <meta property="og:description" content="Explore the beauty of generated fractals interactively.">
+  <meta property="og:url" content="https://driota.xyz/fractal/app-usage.html">
+  <meta property="og:image" content="https://driota.xyz/run/gallery/images/fractal/app-icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to use Fantastic Fractals">
+  <meta name="twitter:description" content="Explore the beauty of generated fractals interactively.">
+  <meta name="twitter:image" content="https://driota.xyz/run/gallery/images/fractal/app-icon-512.png">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../katex/katex.min.css">
+  <link rel="stylesheet" href="../app-accents.css">
+  <!-- AdSense disabled — uncomment to re-enable
+  <meta name="google-adsense-account" content="ca-pub-5400548434612970">
+  <script
+     async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5400548434612970"
+     crossorigin="anonymous"></script>
+  -->
+  <!-- Cloudflare Web Analytics — cookieless, no PII (see misc/website/privacy.md
+       → "Analytics and ads"). Injected into <head> of every rendered site page
+       (shell + homepage) via the ANALYTICS_HEAD placeholder. The token is public (it ships in
+       page HTML) — config, not a secret. To disable, wrap the <script> in an HTML
+       comment. -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": "0117ae5b1fac4c61a5d166f39cb61fee"}'></script>
+</head>
+<body class="app-fractal">
+  <div class="container">
+    <nav class="topnav">
+      <a href="../">← Doctor Iota</a>
+      <span class="spacer"></span>
+      <a href="https://www.youtube.com/@driota">YouTube</a>
+      <a href="https://www.instagram.com/driota.xyz/">Instagram</a>
+      <a href="https://www.tiktok.com/@driota.xyz">TikTok</a>
+      <a href="https://groups.google.com/g/driota">Google Group</a>
+      <a href="https://driota.xyz/feedback.html">Drop a Note</a>
+      <a href="https://github.com/dr4iota/dr4iota.github.io/releases">Releases</a>
+    </nav>
+    <article class="prose">
+    <h1>How to use Fantastic Fractals</h1>
+    <p>Fantastic Fractals has two places to work: the picture, where you move around and drag a fractal&#39;s
+    points, and the Controls pane, with its sliders and colors.</p>
+    <h3>Choosing a fractal</h3>
+    <p>The side menu lists the fractals in three families: <em>Mandelbrot and menagerie</em>, <em>Trees and
+    dragons</em> and <em>Circles and mirrors</em>. Each fractal has its own page in the Help menu.</p>
+    <h3>Parameters</h3>
+    <ul>
+    <li><strong>Sliders</strong> tune the fractal&#39;s parameters, which can change its shape completely.</li>
+    <li><strong>Complex parameters</strong> show as points on the picture and as numbers in the pane. Drag a
+    point to change one. Where their number can change (the tree&#39;s branches, Newton&#39;s roots,
+    the polynomials&#39; coefficients, Indra&#39;s disks, which go in pairs), long-press empty space to
+    add one, or a point to remove that one; a slider that counts them, such as Branches,
+    follows.</li>
+    <li><strong>Slowdown</strong>, where a fractal&#39;s points are sensitive (Julia sets, the tree), makes a
+    dragged point move only a fraction of the way the cursor does, 1/N at N, to tune it
+    precisely.</li>
+    </ul>
+    <h3>Colors</h3>
+    <p>The coloring page has a tab for each region, named for what it colors:</p>
+    <ul>
+    <li><strong>Outside</strong>, the points that escape, and <strong>Inside</strong>, the ones that never do, for most of
+    <em>Mandelbrot and menagerie</em>; one region, <strong>Shapes</strong>, for Newton&#39;s method, Newton for sin z,
+    Magnet and Nova.</li>
+    <li><strong>Shapes</strong>, and the <strong>Background</strong> where no copy lies, for <em>Trees and dragons</em>.</li>
+    <li><strong>Circles</strong>, and the <strong>Background</strong> outside the packing, for the circle packings.</li>
+    <li><strong>Tiles</strong>, and the <strong>Background</strong> or the <strong>Pearls</strong>, for the fractals made by reflecting
+    in circles.</li>
+    </ul>
+    <p>In each, pick a palette and under it set <code>a·t + b</code>, its scale and shift, or one color (the
+    inside may be either; the background is one color). A texture lies over the whole plane, or a
+    copy of it in each part of the art: each escape band&#39;s cell (<strong>Bands</strong>: Mandelbrot, Julia and
+    their polynomial relatives), each circle (<strong>Circles</strong>), each copy (<strong>Copies</strong>) or each tile
+    (<strong>Tiles</strong>). It shows as it is, darkening the colors, or as their light and dark; <em>recolor</em>
+    shows it in the palette&#39;s own colors, and its sliders zoom, turn and move it. <strong>New or
+    manage…</strong> is the last tile of the first region&#39;s palettes.</p>
+    <h3>Around the gallery</h3>
+    <p>The ☰ side menu starts with the gallery&#39;s own pages: <strong>The Lobby</strong>, where every app begins,
+    <strong>My Studio</strong> and, in the installed app, <strong>My Wallet</strong>. Under them, the app you are in lists
+    its own items, and each other app has a row that opens it. In the installed app, the Home
+    button goes back to the Lobby.</p>
+    <h3>The Controls pane</h3>
+    <p>The Controls pane sits beside the art, or below it on an upright screen, and the header&#39;s
+    panel button moves it to the other side. Its <strong>Coloring</strong> row opens the coloring page, and
+    <strong>‹ Controls</strong> comes back.</p>
+    <h3>Coloring</h3>
+    <p>The coloring page has a tab for each region of the art. In each, choose a fill from the
+    palettes, the same in every app, and your own. The last tile, <strong>New or manage…</strong>, makes a
+    palette of your own from the one in place, or opens one of yours to edit, the art showing
+    each change. Under <strong>Texture</strong>, a picture, one of your drawings or a pattern can lie over
+    the region.</p>
+    <h3>My Studio</h3>
+    <p>My Studio keeps what you color the art with, the same in every app, in four tabs:
+    <strong>Palettes</strong>, yours above the built-in ones; <strong>Pictures</strong>, your own (imported in the
+    installed app) above the ones that come with the gallery; <strong>Drawings</strong>, made with its
+    drawing tool; and <strong>Colorings</strong>, saved from a fractal, to open again.</p>
+    <h3>Export and share</h3>
+    <p><strong>Export image</strong>, the button at the top left of the art or the header&#39;s <strong>Sharing</strong> menu,
+    saves the view as a picture. Choose its aspect, from the screen&#39;s to a wallpaper&#39;s, its size,
+    and JPEG or PNG, with a title and credits if you like. An export at the natural size is
+    always free; other sizes use the free exports, until Unlimited Import &amp; Export lifts the
+    limit.</p>
+    <p><strong>Share link</strong>, in the same menu, shares a link to exactly what you see, or copies it:
+    whoever opens it arrives at the same art, view and colors.</p>
+    <h3>Full screen and theme</h3>
+    <p>The full-screen button on the art shows it alone; <strong>Esc</strong> or the button again brings the
+    rest back. The sun or moon in the header switches between the light and the dark theme.</p>
+    </article>
+    <hr>
+    <footer>
+      <p>© Doctor Iota.
+        <small>
+          <a href="../privacy.html">Privacy policy</a> ·
+          <a href="https://github.com/dr4iota/dr4iota.github.io/releases">Releases</a>
+        </small>
+      </p>
+      <small class="build-info">Built 2026-12-07 22:54 UTC · v0.6.2.6 · 8657cb24</small>
+    </footer>
+    <!-- AdSense disabled — uncomment to re-enable
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-5400548434612970"
+         data-ad-slot="5745481735"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+  </div>
+</body>
+</html>
